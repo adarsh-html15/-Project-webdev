@@ -1,0 +1,196 @@
+{
+  "users": [
+    {
+      "id": "u-admin-1",
+      "name": "System Admin",
+      "email": "admin@nestbite.local",
+      "passwordHash": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f",
+      "role": "admin",
+      "city": "Bangalore",
+      "createdAt": "2026-03-02T00:00:00.000Z",
+      "approved": true
+    },
+    {
+      "id": "u-customer-1",
+      "name": "Priya Sharma",
+      "email": "user@nestbite.local",
+      "passwordHash": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f",
+      "role": "customer",
+      "city": "Bangalore",
+      "createdAt": "2026-03-02T00:00:00.000Z",
+      "approved": true
+    },
+    {
+      "id": "u-provider-1",
+      "name": "Anita Rao",
+      "email": "cook@nestbite.local",
+      "passwordHash": "ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f",
+      "role": "provider",
+      "city": "Bangalore",
+      "createdAt": "2026-03-02T00:00:00.000Z",
+      "approved": true
+    },
+    {
+      "id": "9411d11e-14e9-463c-8111-d7bc96102202",
+      "name": "Adarsh maurya",
+      "email": "mauryadarsh15@gmail.com",
+      "passwordHash": "3078354d9a0d03b36e1e2c0e46275b28006384d869ec07a3d04688f1000c419a",
+      "role": "customer",
+      "city": "meerut",
+      "createdAt": "2026-03-02T11:21:53.412Z",
+      "approved": true
+    }
+  ],
+  "providerProfiles": [
+    {
+      "id": "p-1",
+      "userId": "u-provider-1",
+      "displayName": "Anita's Kitchen",
+      "bio": "Fresh homemade South Indian meals with daily rotating menu.",
+      "cuisines": [
+        "South Indian",
+        "North Indian"
+      ],
+      "mealTypes": [
+        "Veg",
+        "Non-Veg"
+      ],
+      "serviceArea": [
+        "Bangalore"
+      ],
+      "deliverySlots": [
+        "Lunch",
+        "Dinner"
+      ],
+      "plans": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "rating": 4.7,
+      "reviewCount": 2,
+      "isApproved": true,
+      "basePrice": 120
+    }
+  ],
+  "menus": [
+    {
+      "id": "m-1",
+      "providerId": "p-1",
+      "dishName": "Veg Thali",
+      "mealType": "Veg",
+      "cuisine": "North Indian",
+      "price": 120,
+      "availability": true,
+      "deliveryTime": "12:30 PM"
+    },
+    {
+      "id": "m-2",
+      "providerId": "p-1",
+      "dishName": "Chicken Curry Meal",
+      "mealType": "Non-Veg",
+      "cuisine": "South Indian",
+      "price": 160,
+      "availability": true,
+      "deliveryTime": "8:00 PM"
+    },
+    {
+      "id": "469d82b7-2484-45d7-ba53-fd5adf7a0037",
+      "providerId": "p-1",
+      "dishName": "biryani",
+      "mealType": "Veg",
+      "cuisine": "name",
+      "price": 123,
+      "availability": true,
+      "deliveryTime": "12"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "c1e63066-313f-4050-aaad-a002bd42661f",
+      "userId": "u-customer-1",
+      "providerId": "p-1",
+      "planType": "weekly",
+      "startDate": "2026-03-02",
+      "notes": "",
+      "totalPrice": 840,
+      "status": "accepted",
+      "createdAt": "2026-03-02T11:19:55.485Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "fe7e3cb9-50cb-4d09-9cb3-319346b419eb",
+      "userId": "u-customer-1",
+      "providerId": "p-1",
+      "menuId": "m-1",
+      "quantity": 1,
+      "totalPrice": 120,
+      "status": "pending",
+      "createdAt": "2026-03-02T11:20:00.876Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r-1",
+      "providerId": "p-1",
+      "userId": "u-customer-1",
+      "rating": 5,
+      "comment": "Tasty food and on-time delivery.",
+      "createdAt": "2026-03-02T00:00:00.000Z"
+    },
+    {
+      "id": "r-2",
+      "providerId": "p-1",
+      "userId": "u-customer-1",
+      "rating": 4,
+      "comment": "Good quantity and hygienic packaging.",
+      "createdAt": "2026-03-02T00:00:00.000Z"
+    }
+  ],
+  "categories": [
+    "Tiffin",
+    "Homemade Meals",
+    "Special Diet"
+  ],
+  "cuisines": [
+    "South Indian",
+    "North Indian",
+    "Bengali",
+    "Punjabi"
+  ],
+  "complaints": [
+    {
+      "id": "da755e5a-058d-4841-a3db-18593f879e90",
+      "userId": "u-customer-1",
+      "title": "dfvzfvzdv",
+      "description": "zdvzdv",
+      "status": "open",
+      "createdAt": "2026-03-02T11:02:48.800Z"
+    },
+    {
+      "id": "c9a6a7ec-ba95-4f48-9be1-20ada21bb3dd",
+      "userId": "u-customer-1",
+      "title": "site problem",
+      "description": "this site is new and getting good.",
+      "status": "open",
+      "createdAt": "2026-03-02T11:11:14.967Z"
+    },
+    {
+      "id": "2b95fe0c-b04b-4ade-903c-4b969efb8cd1",
+      "userId": "u-provider-1",
+      "title": "no orders",
+      "description": "there is no order is comming",
+      "status": "open",
+      "createdAt": "2026-03-02T11:12:42.565Z"
+    },
+    {
+      "id": "f5096661-7e3c-4495-a3cb-25d18d03eadb",
+      "userId": "9411d11e-14e9-463c-8111-d7bc96102202",
+      "title": "no more provider",
+      "description": "there is only ine provider",
+      "status": "open",
+      "createdAt": "2026-03-02T11:22:29.419Z"
+    }
+  ]
+}

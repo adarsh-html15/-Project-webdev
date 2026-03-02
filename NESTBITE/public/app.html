@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NESTBITE Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=IBM+Plex+Serif:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>NESTBITE</h1>
+      <p>Homemade Tiffin & Food Service Platform</p>
+    </div>
+    <div class="topbar-actions">
+      <div id="authState" class="auth-state">Logged in</div>
+      <button id="logoutBtnTop" class="ghost">Logout</button>
+    </div>
+  </header>
+
+  <main id="appShell" class="layout">
+    <section class="panel grow">
+      <h2>Discover Providers</h2>
+      <div class="filters">
+        <input id="q" placeholder="Search by name or keyword" />
+        <select id="fMealType">
+          <option value="">Meal Type</option>
+          <option>Veg</option>
+          <option>Non-Veg</option>
+        </select>
+        <select id="fPlan">
+          <option value="">Plan</option>
+          <option value="daily">Daily</option>
+          <option value="weekly">Weekly</option>
+          <option value="monthly">Monthly</option>
+        </select>
+        <input id="fCuisine" placeholder="Cuisine" />
+        <input id="fCity" placeholder="City" />
+        <input id="fMaxPrice" type="number" placeholder="Max base price" />
+        <button id="searchBtn">Search</button>
+      </div>
+      <div id="providers" class="cards"></div>
+    </section>
+
+    <section class="panel">
+      <h2>My Activity</h2>
+      <button id="loadHistoryBtn">Load My Orders & Subscriptions</button>
+      <h3>Orders</h3>
+      <ul id="myOrders"></ul>
+      <h3>Subscriptions</h3>
+      <ul id="mySubscriptions"></ul>
+    </section>
+
+    <section class="panel" id="providerPanel" hidden>
+      <h2>Provider Dashboard</h2>
+      <button id="loadProviderBtn">Load Dashboard</button>
+      <pre id="providerStats"></pre>
+      <h3>Add Menu Item</h3>
+      <div class="stack">
+        <input id="dishName" placeholder="Dish name" />
+        <select id="dishMealType">
+          <option>Veg</option>
+          <option>Non-Veg</option>
+        </select>
+        <input id="dishCuisine" placeholder="Cuisine" />
+        <input id="dishPrice" type="number" placeholder="Price" />
+        <input id="dishDelivery" placeholder="Delivery time" />
+        <button id="addMenuBtn">Add Menu</button>
+      </div>
+      <h3>Subscription Requests</h3>
+      <ul id="providerRequests"></ul>
+    </section>
+
+    <section class="panel" id="adminPanel" hidden>
+      <h2>Admin Dashboard</h2>
+      <button id="loadAdminBtn">Load Admin Data</button>
+      <h3>Pending Provider Approvals</h3>
+      <ul id="pendingProviders"></ul>
+      <h3>Users</h3>
+      <ul id="adminUsers"></ul>
+    </section>
+
+    <section class="panel">
+      <h2>Raise Complaint</h2>
+      <div class="stack">
+        <input id="complaintTitle" placeholder="Issue title" />
+        <textarea id="complaintDescription" rows="4" placeholder="Describe your issue"></textarea>
+        <button id="complaintBtn">Submit Complaint</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

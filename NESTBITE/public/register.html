@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NESTBITE | Register</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=IBM+Plex+Serif:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>NESTBITE</h1>
+      <p>Homemade Tiffin & Food Service Platform</p>
+    </div>
+    <div class="auth-state">Register</div>
+  </header>
+
+  <section class="auth-gate">
+    <div class="auth-panel">
+      <h2>Create Account</h2>
+      <p class="auth-sub">Join as customer or provider.</p>
+      <div class="stack">
+        <input id="regName" placeholder="Name" />
+        <input id="regEmail" placeholder="Email" />
+        <input id="regPassword" type="password" placeholder="Password" />
+        <input id="regCity" placeholder="City" />
+        <select id="regRole">
+          <option value="customer">Customer</option>
+          <option value="provider">Provider</option>
+        </select>
+        <button id="registerBtn">Create Account</button>
+      </div>
+      <p class="hint">Already registered? <a href="/login">Go to login</a></p>
+    </div>
+
+    <aside class="auth-gallery">
+      <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80" alt="Fresh meal platter" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=1200&q=80" alt="Healthy breakfast spread" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1200&q=80" alt="Homemade dish plate" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Plated gourmet home meal" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=1200&q=80" alt="Indian lunch thali assortment" loading="lazy">
+    </aside>
+  </section>
+
+  <div id="toast"></div>
+  <script src="/auth.js"></script>
+</body>
+</html>

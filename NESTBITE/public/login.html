@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NESTBITE | Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=IBM+Plex+Serif:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>NESTBITE</h1>
+      <p>Homemade Tiffin & Food Service Platform</p>
+    </div>
+    <div class="auth-state">Login</div>
+  </header>
+
+  <section class="auth-gate">
+    <div class="auth-panel">
+      <h2>Login</h2>
+      <p class="auth-sub">Access your customer, provider, or admin dashboard.</p>
+      <div class="stack">
+        <input id="loginEmail" placeholder="Email" />
+        <input id="loginPassword" type="password" placeholder="Password" />
+        <button id="loginBtn">Login</button>
+      </div>
+      <p class="hint">No account? <a href="/register">Create one</a></p>
+      <p class="hint">Demo credentials (password: <code>password123</code>):<br>admin@nestbite.local, user@nestbite.local, cook@nestbite.local</p>
+    </div>
+
+    <aside class="auth-gallery">
+      <img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=1200&q=80" alt="Homemade food in bowls" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1200&q=80" alt="Fresh vegetables and healthy meal ingredients" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80" alt="Healthy prepared plate" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1200&q=80" alt="Traditional curry meal setup" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=1200&q=80" alt="Colorful breakfast spread" loading="lazy">
+    </aside>
+  </section>
+
+  <div id="toast"></div>
+  <script src="/auth.js"></script>
+</body>
+</html>
