@@ -1,0 +1,5 @@
+[build]
+  publish = "NESTBITE/public"
+
+[functions]
+  directory = "netlify/functions"
